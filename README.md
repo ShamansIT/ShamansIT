@@ -2,11 +2,6 @@
 
 I'm a Salesforce developer based in Burgas, Bulgaria. I work with Apex, LWC, Flow, integrations and data models, and lately a lot with Agentforce and LLM integrations.
 
-### Right now
-
-- Building [OrgTown](https://orgtown.space), a free VS Code extension that maps a Salesforce org from SFDX source and shows where every object and field is used, down to the line. You can [try it in the browser](https://orgtown.space/try.html). Bugs and ideas go to [orgtown-issues](https://github.com/ShamansIT/orgtown-issues).
-- Preparing for Salesforce Platform Developer I.
-
 ### Worth a look
 
 | Repo | What it is |
@@ -17,6 +12,8 @@ I'm a Salesforce developer based in Burgas, Bulgaria. I work with Apex, LWC, Flo
 | [Data_Analytics_Iris_Research](https://github.com/ShamansIT/Data_Analytics_Iris_Research) | Data analysis and ML classification on the Iris dataset. |
 
 Most of my client work sits in private repositories, so this page shows only part of it.
+
+In my spare time I made [OrgTown](https://orgtown.space), a small free VS Code tool that shows what a change in a Salesforce org will touch. Feedback goes to [orgtown-issues](https://github.com/ShamansIT/orgtown-issues).
 
 ### Stack
 
